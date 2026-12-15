@@ -9,6 +9,19 @@ The server has **no arbitrary remote shell tool**. Suggested fixes are advisory 
 
 > **Evidence status of this repository draft:** everything under `tests/fixtures/simulated_qnx8/` is **simulated**, as is every `*-simulated` run directory. No QNX SDP, QNX guest, QEMU, qcc, or live AI endpoint was available while drafting. Simulated output is not evidence of QNX execution. Replace it with real captures before the hackathon demo; see [EVIDENCE.md](EVIDENCE.md).
 
+## Quick Start
+
+### Build and run against QNX 8.0
+
+- **QNX version:** QNX SDP 8.0; target `gcc_ntox86_64`.
+- **Target:** QNX 8.0 guest on QEMU (or other supported QNX target hardware).
+- **Toolchain:** QNX SDP 8.0 `qcc -Vgcc_ntox86_64`, OpenSSH `ssh`/`scp`, Python 3.11+.
+- **Build:** `python -m pip install .` on the host; the QNX probe is cross-compiled with `qcc`.
+- **Run:** configure `qnx-doctor.toml`, add the server to an MCP client, call `qnx_diagnose`, then call `qnx_build_and_run` with `user_approved=true`.
+- **Verify:** real output must show `QNX 8.0`, `pidin`, `slog2info`, and `QNX_DOCTOR_HELLO_OK`; see [evidence/](evidence/) and [EVIDENCE.md](EVIDENCE.md).
+
+Full setup details are below. No QNX software, system image, credentials, or license is included.
+
 ## Why it fits the QNX hackathon
 
 The [official rules](https://qnx.devpost.com/rules) allow a host tool supporting QNX 8.0, but require genuine QNX 8.0 use—not just a README. QNX Doctor's evidence path is:

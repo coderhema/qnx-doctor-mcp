@@ -8,8 +8,7 @@ dist/
 qnx-doctor.toml
 qnx-doctor-runs/
 demo-runs/
-evidence/real-*/
-!evidence/real-*/README.md
+qnx-doctor-evidence/
 .env
 *.key
 *.pem
