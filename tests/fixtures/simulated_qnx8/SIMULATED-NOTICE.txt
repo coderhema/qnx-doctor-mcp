@@ -1,0 +1,8 @@
+SIMULATED FIXTURE — NOT QNX EVIDENCE
+
+Every file in this directory is invented sample text for unit tests and for
+`qnx-doctor simulate`. None of it was captured from a QNX 8.0 system.
+
+Before the hackathon demo, replace it with real output captured from your
+QNX 8.0 guest (see EVIDENCE.md). Do not present simulated output as proof
+of QNX execution.

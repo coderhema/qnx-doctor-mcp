@@ -1,0 +1,6 @@
+# SIMULATED: fake slog2info output for tests only. NOT captured from QNX.
+2026-12-15T10:00:01+00:00 6 qnx kernel: boot complete
+2026-12-15T10:01:12+00:00 3 io-pkt-v4-hc: link state changed
+2026-12-15T10:02:44+00:00 2 sensor_app: failed to open /dev/sensor0: No such device
+2026-12-15T10:03:01+00:00 1 sensor_app: segmentation fault (signal 11)
+2026-12-15T10:04:10+00:00 4 system: low memory warning

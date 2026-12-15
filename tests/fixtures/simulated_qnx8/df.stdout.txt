@@ -1,0 +1,5 @@
+# SIMULATED: fake `df -h` output for tests only. NOT captured from QNX.
+Filesystem     Size  Used Avail Use% Mounted on
+/dev/hd0t79    7.8G  2.1G  5.7G  27% /
+tmpfs          512M   12M  500M   3% /tmp
+/dev/hd0t179   1.0G  930M   70M  94% /var

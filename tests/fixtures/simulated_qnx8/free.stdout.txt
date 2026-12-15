@@ -1,0 +1,3 @@
+# SIMULATED: fake `free -k` fallback output for tests only.
+              total        used        free      shared  buff/cache   available
+Mem:        1048576      891289      157287        4096       65536      131072

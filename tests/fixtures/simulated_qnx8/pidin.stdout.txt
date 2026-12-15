@@ -1,0 +1,9 @@
+# SIMULATED: fake `pidin` output for tests only. NOT captured from QNX.
+     pid name
+       1 /proc/boot/procnto-smp-instr
+    4097 /usr/sbin/io-pkt-v4-hc
+    8193 /usr/sbin/devc-ser8250
+   12300 /usr/sbin/slog2
+   16400 8 10 0 0 0 0 0 0 0 /usr/bin/sensor_app
+   20500 /usr/sbin/sshd
+   24600 /usr/bin/sensor_app

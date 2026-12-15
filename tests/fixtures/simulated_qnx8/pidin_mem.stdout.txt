@@ -1,0 +1,3 @@
+# SIMULATED: fake memory summary for parser tests only.
+Total memory: 1024M
+Free memory: 128M

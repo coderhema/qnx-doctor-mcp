@@ -1,0 +1,1 @@
+"""Tests for QNX Doctor using SIMULATED output only."""
